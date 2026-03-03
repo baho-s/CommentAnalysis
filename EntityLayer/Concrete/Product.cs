@@ -1,0 +1,18 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace EntityLayer.Concrete
+{
+    public class Product
+    {
+        public int ProductId { get; set; }
+        public string ProductName { get; set; }
+        
+        public int StoreId { get; set; }//Foregien Key
+        public virtual Store Store { get; set; }//Navigation property
+        public virtual List<Comment> Comments { get; set; }//Nacigation property 1-n/Bir ürünün birden fazla yorumu olabilir.
+    }
+}
